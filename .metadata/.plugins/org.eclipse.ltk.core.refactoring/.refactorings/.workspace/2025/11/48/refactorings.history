@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;springdatajpa&apos; to &apos;springbootdatajpa&apos;&#x0D;&#x0A;- Original element: &apos;springdatajpa&apos;&#x0D;&#x0A;- Renamed element: &apos;springdatajpa&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;springdatajpa&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=springdatajpa" name="springbootdatajpa" references="true" stamp="1764236895446" version="1.0"/>
+</session>

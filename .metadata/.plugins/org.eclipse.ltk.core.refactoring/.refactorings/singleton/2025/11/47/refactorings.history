@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;singleton&apos; to &apos;com.jsp.singleton&apos;&#x0D;&#x0A;- Original project: &apos;singleton&apos;&#x0D;&#x0A;- Original element: &apos;singleton/src/main/java/singleton&apos;&#x0D;&#x0A;- Renamed element: &apos;singleton/src/main/java/com.jsp.singleton&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;singleton&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;singleton" name="com.jsp.singleton" qualified="false" references="true" stamp="1763645426405" textual="false" version="1.0"/>
+</session>
